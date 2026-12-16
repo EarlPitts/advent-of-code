@@ -5,6 +5,7 @@ build-type:      Simple
 
 library solutions
     exposed-modules:
+      , Day05
       , Day03
       , Day02
       , Day01
